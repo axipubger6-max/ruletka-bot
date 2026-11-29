@@ -527,4 +527,4 @@ MINI_APP_HTML = """<!DOCTYPE html>
 
     const tgUser = tg && tg.initDataUnsafe ? tg.initDataUnsafe.user : null;
     const userId = tgUser && tgUser.id ? tgUser.id : 100001;
-    const firstName = tgUser && t
+    const firstName = tgUser && t """
